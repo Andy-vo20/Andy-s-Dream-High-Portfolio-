@@ -15,7 +15,7 @@ const studentProfile = {
 
   tagline: "DREAM-High Scholar | Computational Biology Portfolio",
 
-  bio: "Write a short paragraph about yourself here. You might include your scientific interests, what you hope to learn in DREAM-High, and something you are excited to explore in computational biology.",
+  bio: "Hi, my name is Andy Vo, and I'm a rising senior. In my free time, I love binge-watching shows, listening to true-crime podcasts, and spending quality time with friends and family. What draws me to science is the idea that diseases rarely act alone; they overlap and compound one another, and understanding that interaction feels like one of the most important problems in medicine. In DREAM-High, I hope to build my foundation in computational methods like protein-protein interaction prediction and learn how to move from raw genomic data to questions that matter for patients. My goal is to become a doctor or researcher who studies the human body as one connected system, tracing the smallest molecular details all the way up to the people they affect.",
 
   /*
   Optional photo:
@@ -54,7 +54,7 @@ const studentProfile = {
   */
   finalProject: {
     title: "My DREAM-High Final Project",
-    description: "Write one or two sentences describing your final project.",
+    description: "My project explores why the most common types of cancer differ from one part of the world to another, focusing on how cultural practices like salt-preserved diets, betel nut chewing, and attitudes toward screening shape these patterns. I'll also look at how biology and geography reinforce these cultural differences, using a world map and regional spotlights to show why cancer prevention has to be tailored to place.",
     url: ""
   },
 
